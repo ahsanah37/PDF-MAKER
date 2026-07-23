@@ -1,0 +1,87 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:padding="16dp">
+	<Button
+		android:id="@+id/button1"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:background="#3F51B5"
+		android:text="Select Image"
+		android:textSize="12sp"
+		android:textStyle="bold"
+		android:textColor="#FFFFFF" />
+	<LinearLayout
+		android:id="@+id/linear3"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="12dp"
+		android:gravity="center_vertical"
+		android:orientation="horizontal">
+		<EditText
+			android:id="@+id/edittext1"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:textSize="12sp"
+			android:hint="Enter T-ID"
+			android:layout_weight="1" />
+		<Button
+			android:id="@+id/button_share"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:background="#4CAF50"
+			android:text="Share"
+			android:textSize="12sp"
+			android:textColor="#FFFFFF"
+			android:layout_marginStart="6dp" />
+		<Button
+			android:id="@+id/button2"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:background="#4CAF50"
+			android:text="PDF Download"
+			android:textSize="12sp"
+			android:textColor="#FFFFFF"
+			android:layout_marginStart="6dp" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/linear14"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="8dp"
+		android:gravity="center_vertical"
+		android:orientation="horizontal">
+		<Button
+			android:id="@+id/button_crop"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:background="#9575CD"
+			android:text="Crop Image (Optional)"
+			android:textSize="12sp"
+			android:textColor="#FFFFFF" />
+		<Space
+			android:id="@+id/space2"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1" />
+		<Button
+			android:id="@+id/button4"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Reset"
+			android:textSize="12sp" />
+	</LinearLayout>
+	<ImageView
+		android:id="@+id/imageview1"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_marginTop="16dp"
+		android:src="@drawable/default_image"
+		android:scaleType="fitCenter"
+		android:layout_weight="1" />
+</LinearLayout>
